@@ -188,4 +188,4 @@ Read the premium-driven lift carefully: the historical profile associates higher
 
 **Special flags.** Los Angeles has no county premium. Monterey is scored as an **opening** (profile only, no sticky residual) and should be read against the Santa Cruz path, not as a mature-footprint forecast. Southern California should be screened with the region companion. Headline remains **share**, not enrollment headcount.
 
-Figures: `07_share_2025_vs_2027_base`.
+Figures: `07_share_2025_vs_2027_base`, `07_share_2025_vs_2027_profile_only`, `07_share_2025_vs_2027_profile_low_departure`.

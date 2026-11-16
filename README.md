@@ -23,10 +23,12 @@ Yearly CSVs are ingested into a DuckDB warehouse and transformed with dbt. Histo
 
 ## Research Questions
 
-- What socioeconomic and market characteristics across geographies are associated with Marketplace performance?
-- Which areas currently exhibit these characteristics and outcomes?
-- How are these socioeconomic and market characteristics expected to change over the next five to ten years?
+- What socioeconomic and market characteristics across geographies are associated with better Marketplace performance?
+- Which areas currently exhibit these characteristics, and when does actual performance differ from expectations?
+- How are these characteristics expected to change in the coming years?
+
 - What considerations for future market analysis emerge from these findings?
+
 
 ## Project Scope
 
